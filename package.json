@@ -5,7 +5,7 @@
   "type": "module",
   "workspaces": [
     "packages/*",
-    "my_apps/*"
+    "my_apps"
   ],
   "scripts": {
     "build": "npm run build --workspace=@puzzlekit/core && npm run build --workspace=@puzzlekit/react",
