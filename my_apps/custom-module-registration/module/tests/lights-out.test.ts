@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { lightsOutModule } from "../src/module";
+import { lightsOutModule } from "../src";
 
 const config = { size: 3 };
 

@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { PuzzleRuntime } from "@puzzlekit/core";
 import { PuzzleProvider, usePuzzle, usePuzzleState } from "@puzzlekit/react";
-import { slidingPuzzleModule } from "../../../../packages/modules/sliding-puzzle/src"
-import type { SlidingPuzzleState } from "../../../../packages/modules/sliding-puzzle/src";
+import { slidingPuzzleModule } from "../../packages/modules/sliding-puzzle/src"
+import type { SlidingPuzzleState } from "../../packages/modules/sliding-puzzle/src";
 
 
 function createSlidingPuzzle() {

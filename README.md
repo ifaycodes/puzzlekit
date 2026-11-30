@@ -145,6 +145,7 @@ puzzlekit/
 ├── my_apps/
 │   ├── json-definition-demo/
 │   └── custom-module-registration/
+│       ├── module/
 │       └── lights-out/
 ├── examples/
 └── docs/
@@ -182,9 +183,7 @@ npm run build
 Run the demo application:
 
 ```bash
-cd my_apps/json-definition-demo/
-or
-cd my_apps/custom-module-registration/lights-out/
+cd my_apps/
 
 npm run dev
 ```

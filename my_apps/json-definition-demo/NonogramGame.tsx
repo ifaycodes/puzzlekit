@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import { PuzzleDefinition, PuzzleRuntime } from "@puzzlekit/core";
+import { PuzzleRuntime } from "@puzzlekit/core";
 import {PuzzleProvider, usePuzzle, usePuzzleState} from "@puzzlekit/react";
-import { nonogramModule,} from "../../../../packages/modules/nonogram/src";
-import type {NonogramState, NonogramConfig} from "../../../../packages/modules/nonogram/src";
+import { nonogramModule,} from "../../packages/modules/nonogram/src";
+import type {NonogramState, NonogramConfig} from "../../packages/modules/nonogram/src";
 
 const puzzleConfig: NonogramConfig = {
   rows: 5,

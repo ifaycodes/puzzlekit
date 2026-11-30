@@ -519,3 +519,73 @@ button.tile:hover:not(:disabled) {
   margin: 20px 0;
   color: #4caf80;
 }
+
+.lights-out-game {
+  width: min(100%, 560px);
+  margin: 32px auto;
+}
+
+.lights-out-game .game-heading {
+  margin-bottom: 24px;
+}
+
+.lights-out-game .game-heading h1 {
+  margin: 8px 0;
+}
+
+.lights-out-game .game-heading p:last-child {
+  color: #888;
+  line-height: 1.5;
+}
+
+.lights-board {
+  display: grid;
+  gap: 8px;
+  width: min(100%, 440px);
+  margin: 28px auto;
+}
+
+.light-cell {
+  aspect-ratio: 1;
+  border: 1px solid #444;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.light-cell:active {
+  transform: scale(0.94);
+}
+
+.light-on {
+  background: #f4d35e;
+  border-color: #f4d35e;
+  box-shadow: 0 0 14px rgba(244, 211, 94, 0.25);
+}
+
+.light-off {
+  background: #252525;
+}
+
+.lights-out-game .game-stats {
+  display: flex;
+  gap: 32px;
+  margin: 24px 0;
+}
+
+.lights-out-game .game-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lights-out-game .game-stats span {
+  color: #888;
+  font-size: 13px;
+}
+
+.completion-message {
+  text-align: center;
+  margin: 20px 0;
+  color: #4caf80;
+}

@@ -1,8 +1,8 @@
 import React from "react";
 import { PuzzleRuntime } from "@puzzlekit/core";
 import { PuzzleProvider,  usePuzzle,  usePuzzleState,} from "@puzzlekit/react";
-import { lightsOutModule } from "../module/lights-out.module";
-import type { LightsOutConfig, LightsOutState } from "../module/types";
+import { lightsOutModule } from "../module/src/lights-out.module";
+import type { LightsOutConfig, LightsOutState } from "../module/src/types";
 
 const puzzleConfig: LightsOutConfig = {
   size: 5,

@@ -1,7 +1,9 @@
 import React, { useState } from "react";
-import LightsOutGame from "./games/LightsOutGame";
+import SlidingPuzzleGame from "../json-definition-demo/SlidingPuzzleGame";
+import NonogramGame from "../json-definition-demo/NonogramGame";
+import LightsOutGame from "../custom-module-registration/lights-out/LightsOutGame";
 
-type GameId = "lights-out";
+type GameId = "sliding-puzzle" | "nonogram" | "lights-out";
 
 interface Game {
   id: GameId;
@@ -11,6 +13,18 @@ interface Game {
 }
 
 const games: Game[] = [
+  {
+    id: "sliding-puzzle",
+    name: "Sliding Puzzle",
+    description: "Arrange the numbered tiles in their correct order.",
+    category: "Declarative Module",
+  },
+  {
+    id: "nonogram",
+    name: "Nonogram",
+    description: "Use numerical clues to reveal a hidden picture.",
+    category: "Declarative Module",
+  },
   {
     id: "lights-out",
     name: "Lights Out",
@@ -67,6 +81,9 @@ function App() {
           >
             ← All puzzles
           </button>
+
+          {selectedGame === "sliding-puzzle" && <SlidingPuzzleGame />}
+          {selectedGame === "nonogram" && <NonogramGame />}
           {selectedGame === "lights-out" && <LightsOutGame />}
         </section>
       )}

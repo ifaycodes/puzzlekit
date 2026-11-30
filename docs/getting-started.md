@@ -56,9 +56,7 @@ PuzzleKit includes a demo application containing three playable puzzles:
 Navigate to the demo directory. Pick path of choice:
 
 ```bash
-cd my_apps/json-definition-demo/
-or
-cd my_apps/custom-module-registration/lights-out/
+cd my_apps/
 ```
 
 Start the development server:
